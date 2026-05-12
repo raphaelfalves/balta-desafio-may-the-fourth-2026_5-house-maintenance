@@ -2,7 +2,7 @@
 
 ## 🚀 May The Fourth 2026 - Desafio 5
 
-Oi, eu sou o [seu nome aqui] e este é o espaço onde compartilho minha jornada de aprendizado durante o desafio **May The Fourth 2026**, realizado pelo [balta.io](https://balta.io). 👻
+Oi, eu sou o Rapha e este é o espaço onde compartilho minha jornada de aprendizado durante o desafio **May The Fourth 2026**, realizado pelo [balta.io](https://balta.io). 👻
 
 Aqui você vai encontrar projetos, exercícios e códigos que estou desenvolvendo durante o desafio.
 
@@ -44,3 +44,95 @@ https://balta.io/cursos/fundamentos-do-microsoft-agent-framework
 
 ### Veja meu progresso no desafio
 [Incluir link para o repositório central]
+
+# ▶️ Como rodar o projeto
+
+O projeto utiliza Docker Compose e sobe automaticamente:
+
+- aplicação .NET
+- Ollama
+- download automático do modelo `qwen2.5:3b`
+
+---
+
+## 1. Buildar as imagens
+
+```bash
+docker compose build --no-cache
+```
+
+---
+
+## 2. Subir os containers
+
+```bash
+docker compose up -d
+```
+
+---
+
+## 3. Verificar os containers em execução
+
+```bash
+docker ps
+```
+
+Copie o nome do container da aplicação.
+
+---
+
+## 4. Entrar no container da aplicação
+
+```bash
+docker exec -it nome-do-container sh
+```
+
+---
+
+## 5. Ir para a pasta da aplicação
+
+```bash
+cd /app
+```
+
+---
+
+## 6. Executar a aplicação
+
+```bash
+dotnet App.dll
+```
+
+---
+
+## 7. Digitar as tarefas domésticas
+
+Exemplo:
+
+```txt
+trocar lâmpada, fixar quadro, limpar ralo
+```
+
+A IA irá retornar:
+
+- ordem ideal de execução
+- ferramentas necessárias
+- tempo estimado
+- cuidados de segurança
+- estratégia utilizada
+
+---
+
+## 8. Sair do container
+
+```bash
+exit
+```
+
+---
+
+## 9. Derrubar os containers
+
+```bash
+docker compose down
+```
